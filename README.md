@@ -14,11 +14,11 @@ This repository provides the official implementation of LiteMKNet, including mod
 ## Network Architecture
 
 <p align="center">
-  <img src="assets/fig1.png" width="95%">
+  <img src="assets/fig2.png" width="95%">
 </p>
 
 <p align="center">
-  <em>Figure 1. Overall architecture of LiteMKNet.</em>
+  <em>Figure 2. Overall architecture of LiteMKNet.</em>
 </p>
 
 ## Main Components
